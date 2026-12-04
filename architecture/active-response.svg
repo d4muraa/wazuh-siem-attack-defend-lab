@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Active Response flow for SSH brute force">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+<rect width="960" height="330" rx="16" fill="#0f172a"/>
+<text x="480" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#f8fafc">Active Response · SSH Brute Force</text>
+<text x="480" y="63" text-anchor="middle" font-size="13" font-weight="400" fill="#94a3b8">Scenario 02 · detection → containment</text>
+<rect x="24" y="115" width="152" height="110" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+<text x="100" y="147" text-anchor="middle" font-size="16" font-weight="700" fill="#f8fafc">1. Attack</text>
+<text x="100" y="177" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">Failed SSH login</text>
+<text x="100" y="198" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">from 192.168.1.11</text>
+<rect x="20" y="111" width="160" height="118" rx="13" fill="none" stroke="#f87171" stroke-width="4" opacity="0"><animate attributeName="opacity" values="1;0;0;0;0" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></rect>
+<path d="M180 170H210" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="214" y="115" width="152" height="110" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+<text x="290" y="147" text-anchor="middle" font-size="16" font-weight="700" fill="#f8fafc">2. Collect</text>
+<text x="290" y="177" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">Agent ships the</text>
+<text x="290" y="198" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">sshd log event</text>
+<rect x="210" y="111" width="160" height="118" rx="13" fill="none" stroke="#fbbf24" stroke-width="4" opacity="0"><animate attributeName="opacity" values="0;1;0;0;0" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></rect>
+<path d="M370 170H400" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="404" y="115" width="152" height="110" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<text x="480" y="147" text-anchor="middle" font-size="16" font-weight="700" fill="#f8fafc">3. Detect</text>
+<text x="480" y="177" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">Rule 5760 fires</text>
+<text x="480" y="198" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">level 5</text>
+<rect x="400" y="111" width="160" height="118" rx="13" fill="none" stroke="#38bdf8" stroke-width="4" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></rect>
+<path d="M560 170H590" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="594" y="115" width="152" height="110" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+<text x="670" y="147" text-anchor="middle" font-size="16" font-weight="700" fill="#f8fafc">4. Respond</text>
+<text x="670" y="177" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">firewall-drop</text>
+<text x="670" y="198" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">runs on the agent</text>
+<rect x="590" y="111" width="160" height="118" rx="13" fill="none" stroke="#34d399" stroke-width="4" opacity="0"><animate attributeName="opacity" values="0;0;0;1;0" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></rect>
+<path d="M750 170H780" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<rect x="784" y="115" width="152" height="110" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+<text x="860" y="147" text-anchor="middle" font-size="16" font-weight="700" fill="#f8fafc">5. Contain</text>
+<text x="860" y="177" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">iptables DROP</text>
+<text x="860" y="198" text-anchor="middle" font-size="13" font-weight="400" fill="#cbd5e1">for 600 seconds</text>
+<rect x="780" y="111" width="160" height="118" rx="13" fill="none" stroke="#34d399" stroke-width="4" opacity="0"><animate attributeName="opacity" values="0;0;0;0;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></rect>
+<text x="480" y="272" text-anchor="middle" font-size="14" font-weight="400" fill="#f8fafc">Block expires automatically after 10 minutes</text>
+<text x="480" y="298" text-anchor="middle" font-size="12" font-weight="400" fill="#94a3b8">No failure threshold: the response is tied to every rule 5760 event</text>
+</svg>

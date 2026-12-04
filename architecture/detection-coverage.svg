@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Detection coverage across four scenarios">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+<rect width="960" height="400" rx="16" fill="#0f172a"/>
+<text x="480" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#f8fafc">Default Detection Coverage</text>
+<text x="480" y="63" text-anchor="middle" font-size="13" font-weight="400" fill="#94a3b8">What the Wazuh default configuration caught</text>
+<rect x="30" y="95" width="900" height="56" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="52" y="129" text-anchor="start" font-size="16" font-weight="700" fill="#94a3b8">01</text>
+<text x="90" y="121" text-anchor="start" font-size="15" font-weight="600" fill="#f8fafc">Network reconnaissance</text>
+<text x="90" y="140" text-anchor="start" font-size="12" font-weight="400" fill="#94a3b8">T1046</text>
+<rect x="320" y="117" width="440" height="12" rx="6" fill="#334155"/>
+<text x="910" y="121" text-anchor="end" font-size="13" font-weight="700" fill="#f87171">NOT DETECTED<animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></text>
+<text x="910" y="140" text-anchor="end" font-size="12" font-weight="400" fill="#94a3b8">0 related alerts</text>
+<rect x="30" y="165" width="900" height="56" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="52" y="199" text-anchor="start" font-size="16" font-weight="700" fill="#94a3b8">02</text>
+<text x="90" y="191" text-anchor="start" font-size="15" font-weight="600" fill="#f8fafc">SSH brute force</text>
+<text x="90" y="210" text-anchor="start" font-size="12" font-weight="400" fill="#94a3b8">T1110.001</text>
+<rect x="320" y="187" width="440" height="12" rx="6" fill="#334155"/>
+<rect x="320" y="187" width="440" height="12" rx="6" fill="#34d399"><animate attributeName="width" values="0;440;440" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite"/></rect>
+<text x="910" y="191" text-anchor="end" font-size="13" font-weight="700" fill="#34d399">DETECTED</text>
+<text x="910" y="210" text-anchor="end" font-size="12" font-weight="400" fill="#94a3b8">rule 5760</text>
+<rect x="30" y="235" width="900" height="56" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="52" y="269" text-anchor="start" font-size="16" font-weight="700" fill="#94a3b8">03</text>
+<text x="90" y="261" text-anchor="start" font-size="15" font-weight="600" fill="#f8fafc">SQL injection</text>
+<text x="90" y="280" text-anchor="start" font-size="12" font-weight="400" fill="#94a3b8">T1190</text>
+<rect x="320" y="257" width="440" height="12" rx="6" fill="#334155"/>
+<text x="910" y="261" text-anchor="end" font-size="13" font-weight="700" fill="#f87171">NOT DETECTED<animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></text>
+<text x="910" y="280" text-anchor="end" font-size="12" font-weight="400" fill="#94a3b8">0 related alerts</text>
+<rect x="30" y="305" width="900" height="56" rx="10" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+<text x="52" y="339" text-anchor="start" font-size="16" font-weight="700" fill="#94a3b8">04</text>
+<text x="90" y="331" text-anchor="start" font-size="15" font-weight="600" fill="#f8fafc">File integrity</text>
+<text x="90" y="350" text-anchor="start" font-size="12" font-weight="400" fill="#94a3b8">T1565.001</text>
+<rect x="320" y="327" width="440" height="12" rx="6" fill="#334155"/>
+<rect x="320" y="327" width="220" height="12" rx="6" fill="#fbbf24"><animate attributeName="width" values="0;220;220" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite"/></rect>
+<text x="910" y="331" text-anchor="end" font-size="13" font-weight="700" fill="#fbbf24">PARTIAL</text>
+<text x="910" y="350" text-anchor="end" font-size="12" font-weight="400" fill="#94a3b8">tracked, no alert</text>
+<text x="480" y="388" text-anchor="middle" font-size="11" font-weight="400" fill="#94a3b8">Bar length is a qualitative level (none / partial / detected), not a measured percentage</text>
+</svg>

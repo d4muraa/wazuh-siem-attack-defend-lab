@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Lab topology: Kali attacks DVWA-target, whose agent reports to the Wazuh server">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+<rect width="960" height="430" rx="16" fill="#0f172a"/>
+<text x="480" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#f8fafc">Lab Topology</text>
+<text x="480" y="63" text-anchor="middle" font-size="13" font-weight="400" fill="#94a3b8">VirtualBox · bridged network · 192.168.1.0/24</text>
+<rect x="30" y="120" width="230" height="120" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="2"/>
+<text x="145" y="155" text-anchor="middle" font-size="18" font-weight="700" fill="#f8fafc">Kali Linux</text>
+<text x="145" y="182" text-anchor="middle" font-size="14" font-weight="400" fill="#f87171">192.168.1.11</text>
+<text x="145" y="212" text-anchor="middle" font-size="12" font-weight="400" fill="#cbd5e1">Nmap · Hydra · Ncrack · sqlmap</text>
+<rect x="365" y="120" width="230" height="120" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="2"/>
+<text x="480" y="155" text-anchor="middle" font-size="18" font-weight="700" fill="#f8fafc">DVWA-target</text>
+<text x="480" y="182" text-anchor="middle" font-size="14" font-weight="400" fill="#fbbf24">192.168.1.10</text>
+<text x="480" y="212" text-anchor="middle" font-size="12" font-weight="400" fill="#cbd5e1">Wazuh agent · Docker · DVWA</text>
+<rect x="700" y="120" width="230" height="120" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+<text x="815" y="155" text-anchor="middle" font-size="18" font-weight="700" fill="#f8fafc">Wazuh Server</text>
+<text x="815" y="182" text-anchor="middle" font-size="14" font-weight="400" fill="#38bdf8">192.168.1.7</text>
+<text x="815" y="212" text-anchor="middle" font-size="12" font-weight="400" fill="#cbd5e1">Manager · Indexer · Dashboard</text>
+<path d="M260 180H361" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<circle r="5" fill="#f87171"><animateMotion path="M260 180H361" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="312" y="167" text-anchor="middle" font-size="12" font-weight="400" fill="#cbd5e1">attack</text>
+<path d="M595 160H696" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<circle r="5" fill="#fbbf24"><animateMotion path="M595 160H696" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="647" y="147" text-anchor="middle" font-size="12" font-weight="400" fill="#cbd5e1">1514/1515</text>
+<path d="M700 205H599" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<circle r="5" fill="#34d399"><animateMotion path="M700 205H599" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="647" y="226" text-anchor="middle" font-size="12" font-weight="400" fill="#34d399">response</text>
+<rect x="700" y="320" width="230" height="70" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+<text x="815" y="350" text-anchor="middle" font-size="16" font-weight="700" fill="#f8fafc">Analyst browser</text>
+<text x="815" y="373" text-anchor="middle" font-size="12" font-weight="400" fill="#cbd5e1">Wazuh Dashboard</text>
+<path d="M815 320V244" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+<circle r="5" fill="#34d399"><animateMotion path="M815 320V244" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="827" y="287" text-anchor="start" font-size="12" font-weight="400" fill="#cbd5e1">HTTPS 443</text>
+<text x="30" y="355" text-anchor="start" font-size="12" font-weight="400" fill="#fbbf24">Yellow: agent events to the server</text>
+<text x="30" y="378" text-anchor="start" font-size="12" font-weight="400" fill="#34d399">Green: Active Response and analyst access</text>
+</svg>
